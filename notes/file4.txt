@@ -1,0 +1,3 @@
+Here is the lis of directories and files.
+It is the central storage system
+from here we can connect to remote server
