@@ -1,0 +1,17 @@
+# Ignore SSH keys and secrets
+.ssh/
+*.pem
+*.key
+
+# Ignore system files
+*.log
+*.tmp
+*.swp
+
+# Ignore editor/IDE files
+.vscode/
+*.code-workspace
+
+# Ignore OS-specific files
+Thumbs.db
+.DS_Store
